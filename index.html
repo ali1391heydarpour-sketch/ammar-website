@@ -1133,6 +1133,13 @@ footer {
             </div>
             <div class="lawyer-name">سید اشرف قتالی</div>
         </div>
+
+        <div class="lawyer-card" onclick="openLawyer('hoseiny')">
+            <div class="lawyer-photo">
+                <img src="hoseiny.jpg" alt="جعفر حسینی">
+            </div>
+            <div class="lawyer-name">جعفر حسینی</div>
+        </div>
     </div>
 </section>
 
@@ -1184,7 +1191,7 @@ footer {
         <div class="pdf-card"><div class="pdf-title">د متحدالمال کنه: 24</div><a class="download-btn" href="ghanon23.pdf" download>دانلود</a></div>
         <div class="pdf-card"><div class="pdf-title">اصولنامه جزایی محاکم</div><a class="download-btn" href="ghanon24.pdf" download>دانلود</a></div>
         <div class="pdf-card"><div class="pdf-title">د زوجینو د تفریق اصولنامی د انفاذ په هکله د عالیقدر امیرالمومنین فرمان کنه:</div><a class="download-btn" href="ghanon25.pdf" download>دانلود</a></div>
-        <div class="pdf-card"><div class="pdf-title">مجموعه متحدالمال‌های بابت سال ۱۴۴۶ هـ ق</div><a class="download-btn" href="ghanon26.pdf" download>دانلود</a></div>
+        <div class="pdf-card"><div class="pdf-title">اصول نامه تفریق زوجین</div><a class="download-btn" href="ghanon26.pdf" download>دانلود</a></div>
     </div>
 </section>
 
@@ -1495,6 +1502,16 @@ const lawyers = {
             ["سمت", "وکیل شرکت"],
             ["تحصیلات", "فوق لیسانس حقوق جزا"],
             ["سابقه", "بیش از ۸ سال وکالت"]
+        ]
+    },
+
+    hoseiny: {
+        name: "جعفر حسینی",
+        image: "hoseiny.jpg",
+        details: [
+            ["سمت", "نماینده در ایران"],
+            ["تحصیلات", "فوق لیسانس حقوق جزا از مشهد"],
+            ["سابقه", "۵ سال وکالت"]
         ]
     }
 };
@@ -1843,4 +1860,3 @@ loadQA();
 
 </body>
 </html>
-```
