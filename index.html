@@ -1020,6 +1020,595 @@ footer {
         margin: 5px 0;
     }
 }
+/* POLISHED BRAND REFRESH */
+:root {
+    --brand-navy: #101d43;
+    --brand-blue: #172c5d;
+    --brand-gold: #c5a24c;
+    --brand-ink: #f4f6ff;
+    --brand-muted: #c4cce2;
+    --brand-paper: #0b1435;
+    --brand-line: rgba(212, 175, 55, 0.4);
+    --brand-card: #101a48;
+    --brand-shadow: 0 16px 42px rgba(0, 0, 0, 0.25);
+}
+
+html {
+    scroll-padding-top: 105px;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #142b5d;
+    color: #fff;
+    line-height: 1.9;
+    overflow-x: hidden;
+}
+
+header {
+    background: rgba(13, 27, 62, 0.98);
+    border-bottom: 1px solid rgba(197, 162, 76, 0.7);
+    box-shadow: 0 8px 24px rgba(7, 15, 38, 0.13);
+}
+
+.navbar {
+    max-width: 1320px;
+    min-height: 82px;
+    padding: 13px 30px;
+    gap: 20px;
+}
+
+.site-title {
+    color: #e2c36e;
+    font-size: 20px;
+    letter-spacing: -0.2px;
+}
+
+.nav-links {
+    gap: 5px;
+}
+
+.nav-links a {
+    padding: 7px 11px;
+    border-radius: 999px;
+    font-size: 15px;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #f2d987;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+section {
+    padding: 88px 7%;
+}
+
+#services,
+#laws,
+#consultation {
+    background: transparent;
+}
+
+#about,
+#lawyers,
+#qa,
+#contact {
+    background: transparent;
+}
+
+.section-title {
+    color: #d4af37;
+    font-size: clamp(28px, 3vw, 36px);
+    margin-bottom: 42px;
+    line-height: 1.5;
+}
+
+.section-title::after {
+    width: 72px;
+    height: 4px;
+    border-radius: 99px;
+    background: var(--brand-gold);
+    margin-top: 15px;
+}
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 610px;
+    padding: 70px 20px 85px;
+    background:
+        #142b5d;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(226, 195, 110, 0.16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero::before {
+    width: 460px;
+    height: 460px;
+    top: -260px;
+    right: -100px;
+}
+
+.hero::after {
+    width: 360px;
+    height: 360px;
+    bottom: -240px;
+    left: -80px;
+}
+
+.hero-logo {
+    width: 205px;
+    height: 205px;
+    margin-bottom: 24px;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.22));
+}
+
+.hero h1 {
+    max-width: 900px;
+    color: #d4af37;
+    font-size: clamp(30px, 4.2vw, 46px);
+    line-height: 1.55;
+    margin-bottom: 13px;
+}
+
+.hero p {
+    color: #fff;
+    font-size: clamp(17px, 2vw, 21px);
+    font-weight: 700;
+    margin-bottom: 26px;
+}
+
+.hero-btn {
+    background: linear-gradient(135deg, #e4c76f, #c5a24c);
+    color: #16203a;
+    padding: 11px 30px;
+    border-radius: 999px;
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.16);
+}
+
+.hero-btn:hover {
+    background: #f0d987;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.22);
+}
+
+.about-box,
+.consultation-box,
+.qa-form-box,
+.contact-box {
+    background: rgba(8, 18, 60, 0.88);
+    border: 1px solid rgba(212, 175, 55, 0.55);
+    border-radius: 18px;
+    box-shadow: var(--brand-shadow);
+}
+
+.about-box {
+    border-right: 4px solid var(--brand-gold);
+    padding: clamp(24px, 4vw, 42px);
+}
+
+.about-box p {
+    color: #f1f3ff;
+    font-size: 18px;
+    line-height: 2.1;
+}
+
+.services-grid,
+.lawyers-grid {
+    gap: 22px;
+}
+
+.service-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 170px;
+    padding: 28px;
+    color: #d4af37;
+    background: linear-gradient(135deg, #111b4b, #17265e);
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17, 31, 67, 0.05);
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--brand-gold), transparent);
+    opacity: 0.8;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(197, 162, 76, 0.65);
+    box-shadow: var(--brand-shadow);
+}
+
+.lawyer-card {
+    background: #101a48;
+    border: 1px solid var(--brand-line);
+    border-radius: 16px;
+    box-shadow: 0 9px 28px rgba(17, 31, 67, 0.07);
+}
+
+.lawyer-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(197, 162, 76, 0.75);
+    box-shadow: var(--brand-shadow);
+}
+
+.lawyer-photo {
+    height: 420px;
+    background: #101a48;
+}
+
+.lawyer-photo img {
+    transition: transform 0.5s ease;
+}
+
+.lawyer-card:hover .lawyer-photo img {
+    transform: scale(1.025);
+}
+
+.lawyer-name {
+    min-height: 75px;
+    color: #d4af37;
+    font-size: 20px;
+}
+
+.modal {
+    background: rgba(8, 16, 38, 0.76);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #0d1745, #101e58);
+    border: 1px solid rgba(197, 162, 76, 0.75);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.3);
+}
+
+.modal-name {
+    color: #d4af37;
+}
+
+.modal-details {
+    color: #fff;
+}
+
+.modal-photo {
+    background: #101a48;
+}
+
+.close-modal {
+    background: var(--brand-gold);
+}
+
+.laws-container {
+    gap: 16px;
+}
+
+.pdf-card {
+    background: linear-gradient(135deg, #10194a, #17255b);
+    border: 1px solid var(--brand-line);
+    border-radius: 14px;
+    box-shadow: 0 7px 22px rgba(17, 31, 67, 0.05);
+}
+
+.pdf-title {
+    color: #fff;
+    line-height: 1.8;
+}
+
+.download-btn {
+    background: #d4af37;
+    color: #111;
+    border-radius: 999px;
+    padding: 8px 18px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.download-btn:hover {
+    background: #f0d875;
+    transform: translateY(-1px);
+}
+
+.consultation-box,
+.qa-form-box,
+.contact-box {
+    padding: clamp(24px, 4vw, 42px);
+}
+
+.consultation-intro,
+.qa-intro,
+.contact-intro {
+    color: #e1e6f7;
+    font-size: 18px;
+}
+
+.form-group label,
+.contact-label {
+    color: #d4af37;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    color: #fff;
+    background: #101a48;
+    border: 1px solid rgba(212, 175, 55, 0.65);
+    border-radius: 9px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aeb7d0;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--brand-gold);
+    box-shadow: 0 0 0 3px rgba(197, 162, 76, 0.14);
+}
+
+.form-group select option {
+    color: #fff;
+    background: #101a48;
+}
+
+.form-check {
+    color: #e1e6f7;
+}
+
+.submit-consultation,
+.submit-question {
+    color: #14203b;
+    background: linear-gradient(135deg, #e2c66f, #c5a24c);
+    border-radius: 9px;
+}
+
+.submit-consultation:hover,
+.submit-question:hover {
+    background: #efd681;
+}
+
+.form-status.success {
+    color: #7cff91;
+    background: rgba(40, 167, 69, 0.18);
+    border-color: #4caf50;
+}
+
+.form-status.error {
+    color: #ff8c98;
+    background: rgba(220, 53, 69, 0.18);
+    border-color: #dc3545;
+}
+
+.qa-description,
+.qa-notice {
+    color: var(--brand-muted);
+}
+
+.qa-card,
+.qa-loading,
+.qa-empty,
+.qa-error {
+    color: #fff;
+    background: linear-gradient(135deg, #10194a, #17255b);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(17, 31, 67, 0.05);
+}
+
+.qa-card-category {
+    color: #f0d875;
+    background: rgba(212, 175, 55, 0.14);
+    border-color: rgba(212, 175, 55, 0.65);
+}
+
+.qa-card-question-title,
+.qa-card-answer-title {
+    color: #d4af37;
+}
+
+.qa-card-question,
+.qa-card-answer {
+    color: #f1f3ff;
+}
+
+.qa-card-answer-box {
+    background: rgba(0, 0, 0, 0.18);
+    border-right-color: var(--brand-gold);
+}
+
+.qa-card-date {
+    color: #c6cbea;
+}
+
+.qa-refresh {
+    color: #d4af37;
+    border-color: var(--brand-gold);
+    border-radius: 999px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.qa-refresh:hover {
+    color: #111;
+    background: #d4af37;
+}
+
+.address {
+    color: #d4af37;
+}
+
+.contact-label,
+.contact-value,
+.contact-link {
+    color: #fff;
+}
+
+.contact-link:hover {
+    color: #d4af37;
+}
+
+.copy-btn {
+    color: #d4af37;
+    border-color: #d8c27c;
+    border-radius: 999px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.copy-btn:hover {
+    color: #111;
+    background: #d4af37;
+}
+
+footer {
+    color: #e2c36e;
+    background: #0b1534;
+    border-top: 1px solid rgba(197, 162, 76, 0.7);
+}
+
+:focus-visible {
+    outline: 3px solid rgba(197, 162, 76, 0.75);
+    outline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 14px 22px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .nav-links a {
+        padding: 6px 9px;
+        font-size: 14px;
+    }
+
+    .lawyer-photo {
+        height: 390px;
+    }
+}
+
+@media (max-width: 700px) {
+    section {
+        padding: 66px 20px;
+    }
+
+    .navbar {
+        gap: 8px;
+    }
+
+    .nav-links {
+        line-height: 1.6;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 55px 20px 65px;
+    }
+
+    .hero-logo {
+        width: 175px;
+        height: 175px;
+    }
+
+    .section-title {
+        margin-bottom: 32px;
+    }
+
+    .lawyer-photo {
+        height: 390px;
+    }
+
+    .modal-body {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .modal-photo {
+        width: min(100%, 260px);
+        height: 280px;
+    }
+
+    .modal-info {
+        width: 100%;
+        text-align: right;
+    }
+
+    .modal-name {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .modal-details {
+        font-size: 16px;
+    }
+
+    .contact-item {
+        grid-template-columns: 44px minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .site-title {
+        font-size: 17px;
+    }
+
+    .nav-links {
+        gap: 2px 5px;
+    }
+
+    .nav-links a {
+        padding: 5px 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-logo {
+        width: 155px;
+        height: 155px;
+    }
+
+    .lawyer-photo {
+        height: 350px;
+    }
+
+    .contact-box {
+        padding: 22px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
 </style>
 </head>
 
@@ -1122,9 +1711,9 @@ footer {
 
         <div class="lawyer-card" onclick="openLawyer('yousefi')">
             <div class="lawyer-photo">
-                <img src="yousefi.jpg" alt="ماستر روح‌الله یوسفی">
+                <img src="yousefi.jpg" alt="روح‌الله یوسفی">
             </div>
-            <div class="lawyer-name">ماستر روح‌الله یوسفی</div>
+            <div class="lawyer-name">روح‌الله یوسفی</div>
         </div>
 
         <div class="lawyer-card" onclick="openLawyer('qatali')">
@@ -1139,6 +1728,13 @@ footer {
                 <img src="hoseiny.jpg" alt="جعفر حسینی">
             </div>
             <div class="lawyer-name">جعفر حسینی</div>
+        </div>
+
+        <div class="lawyer-card" onclick="openLawyer('zaher')">
+            <div class="lawyer-photo">
+                <img src="mohammady.jpg" alt="ظاهر محمدی">
+            </div>
+            <div class="lawyer-name">ظاهر محمدی</div>
         </div>
     </div>
 </section>
@@ -1486,11 +2082,11 @@ const lawyers = {
     },
 
     yousefi: {
-        name: "ماستر روح‌الله یوسفی",
+        name: "روح‌الله یوسفی",
         image: "yousefi.jpg",
         details: [
             ["سمت", "معاون شرکت"],
-            ["تحصیلات", "ماستری حقوق خصوصی"],
+            ["تحصیلات", "فوق لیسانس حقوق خصوصی"],
             ["سابقه", "بیش از ۱۰ سال وکالت"]
         ]
     },
@@ -1512,6 +2108,16 @@ const lawyers = {
             ["سمت", "نماینده در ایران"],
             ["تحصیلات", "فوق لیسانس حقوق جزا از مشهد"],
             ["سابقه", "۵ سال وکالت"]
+        ]
+    },
+
+    zaher: {
+        name: "ظاهر محمدی",
+        image: "mohammady.jpg",
+        details: [
+            ["سمت", "نماینده مزار شریف"],
+            ["تحصیلات", "فوق لیسانس حقوق جزا"],
+            ["سابقه", "بیش از ۱۰ سال وکالت"]
         ]
     }
 };
